@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Contact | Bianca Gruber Portfolio</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html">Bianca Gruber</a></p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects/Work</a></li>
+        <li><a href="contact.html" aria-current="page">About/Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h1 id="about-heading">About &amp; Contact</h1>
+      <h2 id="bio-heading">About Me</h2>
+      <p>
+      I am 30 years old and a stay at home mom, I love animals and working on computers. I also have 6 kids and I help take care of my grandmother in law. Been married for 8 years and very happy.
+      </p>
+
+      <h3>Core Skills &amp; Interests</h3>
+      <ul>
+        <li>HTML semantics and document structure</li>
+        <li>Information architecture and wireframing</li>
+        <li>Collaborative problem-solving</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in Touch</h2>
+      <p> if anyone needs to contact me
+      </p>
+      <address>
+        <p>Email: <a href="mailto:Biancagruber766@gmail.com">Biancagruber766@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/example-user">github.com/example-user</a></p>
+        <p>Location: 343 long horn rd paducah ky</p>
+      </address> 343 longhorn rod 
+    </section> paducah, ky 
+  </main> 42001
+
+  <footer>
+    <p>&copy; 2026 Bianca Gruber. All rights reserved.</p>
+  </footer>
+</body> 
+</html>
