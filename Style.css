@@ -4,7 +4,7 @@ body {
   padding: 24px;
   font-family: Georgia, "Times New Roman",serif;
   line-height: 1.6;
-  background-color: #fafa7f2;
+  background-color: #FAF7F2;
   color: #1F2428;
 }
 
@@ -22,8 +22,8 @@ footer {
   max-width: 760px;
   margin: 32px auto 0;
   padding: 1.5rem;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
+  border-top: 1px solid #DCD8CE;
+  color: #57534E;
   font-size: 0.875rem;
   text-align: center;
 }
